@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixMate - Complaint Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FixMate</h1>
+        <p>Apartment / PG Complaint Management</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#submit">Submit Complaint</a>
+        <a href="#complaints">My Complaints</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Welcome to FixMate</h2>
+        <p>Report your apartment or PG problems and track their status.</p>
+        <a href="#submit" class="button">Report an Issue</a>
+    </section>
+
+    <!-- Complaint Form -->
+    <section id="submit" class="container">
+
+        <h2>Submit a Complaint</h2>
+
+        <form id="complaintForm">
+
+            <label>Resident Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Room / Flat Number</label>
+            <input type="text" id="room" placeholder="Example: 204">
+
+            <label>Contact Information</label>
+            <input type="text" id="contact" placeholder="Phone or email">
+
+            <label>Complaint Category</label>
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="Electricity">Electricity</option>
+                <option value="Plumbing">Plumbing</option>
+                <option value="Water Supply">Water Supply</option>
+                <option value="Internet">Internet</option>
+                <option value="Housekeeping">Housekeeping</option>
+                <option value="Maintenance">Maintenance</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Priority</label>
+            <select id="priority">
+                <option value="">Select Priority</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <label>Description</label>
+            <textarea id="description" rows="5"
+                placeholder="Describe your problem"></textarea>
+
+            <label>Additional Information</label>
+            <textarea id="additional" rows="3"
+                placeholder="Any additional information"></textarea>
+
+            <button type="submit">Submit Complaint</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+    <!-- Complaint List -->
+    <section id="complaints" class="container">
+
+        <h2>My Complaints</h2>
+
+        <div class="search-area">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search complaints..."
+            >
+
+            <select id="filter">
+                <option value="All">All Status</option>
+                <option value="Pending">Pending</option>
+                <option value="In Progress">In Progress</option>
+                <option value="Resolved">Resolved</option>
+            </select>
+
+        </div>
+
+        <div id="complaintList"></div>
+
+    </section>
+
+    <!-- Complaint Details -->
+    <div id="detailsBox" class="modal">
+
+        <div class="modal-content">
+
+            <span id="closeDetails">&times;</span>
+
+            <h2>Complaint Details</h2>
+
+            <div id="details"></div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>FixMate © 2026 | Apartment Maintenance Platform</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
